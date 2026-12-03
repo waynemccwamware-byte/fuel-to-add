@@ -382,6 +382,9 @@
 @media print{ .ggp-lang-switch{ display:none !important; } }
 </style>
 <!-- GGP-FOOTER-CSS END -->
+<style>/* 02-Dec-2026: same 12 px side margin in every app (title 16 px from the edge on a phone) */
+html body{ padding-left:max(12px, env(safe-area-inset-left)); padding-right:max(12px, env(safe-area-inset-right)); }
+</style>
 </head>
 <body>
 <div class="rig">
@@ -389,7 +392,7 @@
   <div class="ggp-nav-row"><nav id="ggpNav" class="ggp-nav" aria-label="GeezerGeek Pilot apps"></nav></div>
   <div class="title-row">
     <h1>How Much Fuel to Add?</h1>
-    <span class="ver mono">v1.7</span>
+    <span class="ver mono">v1.8</span>
   </div>
   <p class="purpose-line"><span class="purpose-label">Purpose:</span> Enter the fuel you'll have after the current leg and the minimum you need for the next leg, alternate and reserve included. Get the fuel to add in gallons and liters, total and per side.</p>
 
